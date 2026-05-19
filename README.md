@@ -1,3 +1,3 @@
 # Minecraft_code
 
-Building a Minecraft clone because Mojang won’t hire me anyway.
+Developed a 20x20 Minecraft-inspired block platform using Python and Ursina Engine.
